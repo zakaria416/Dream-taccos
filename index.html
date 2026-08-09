@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <title>Dream Tacos</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <style>
+            /* توحيد الخلفية العامة للموقع باللون الأزرق الداكن لضمان عدم بقاء أي خلفية بيضاء */
+            body {
+                background-color: #0f172a !important;
+                color: #ffffff !important;
+            }
+
+            section {
+                background-color: transparent !important;
+            }
+
+            .projects {
+                background-color: #0f172a !important;
+            }
+
+            /* إزالة أي خلفية زرقاء اجبارية من البرغر وباقي البطاقات العادية */
+            .projects-card {
+                background-color: #1a1a1a !important;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+            }
+
+            /* التعديلات المباشرة لضمان ترتيب عناصر السلة عمودياً وتصغير حجمها */
+            #customer-name:focus,
+            #customer-phone:focus {
+                border-color: #28a745 !important;
+                box-shadow: 0 0 5px rgba(40, 167, 69, 0.4) !important;
+                outline: none !important;
+            }
+            #notification-box:not(:empty) {
+                background-color: #dc3545 !important;
+                color: #ffffff !important;
+                padding: 10px;
+                text-align: center;
+                border-radius: 5px;
+                margin-bottom: 15px;
+            }
+            #cart > div {
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: flex-start !important;
+                gap: 4px !important;
+                padding: 10px 12px !important;
+                margin-bottom: 8px !important;
+                font-size: 12px !important;
+            }
+            #cart > div span, 
+            #cart > div div, 
+            #cart > div p {
+                font-size: 12px !important;
+            }
+        </style>
+    </head>
+<body>
+
+    <div id="loader">
+        <div class="loader-logo">🌮</div>
+        <h2>Dream Tacos</h2>
+    </div>
+
+    <header>
+        <div class="navigation"></div>
+    </header>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Rechercher un plat...">
+        <div id="searchResults" class="search-results"></div>
+        <button id="searchBtn">Rechercher</button>
+    </div>
+
+    <section class="main">
+        <div>
+            <h2 style="color: #ffffff !important;">Dream Tacos salé</h2>
+            <h3 style="color: #ffffff !important;">Des ingrédients frais et un goût exceptionnel.</h3> 
+            <a href="#projects" class="main-btn">Commander Maintenant</a>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/tacos_dream_" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@dream_tacos?_r=1&_t=ZS-98gvsNqIVui" target="_blank">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards" id="Services">
+        <h2 class="title">services</h2>
+        <div class="content">
+            <div class="card">
+                <div class="ican">
+                    <i class="fas fa-carrot"></i>
+                </div>
+                <div class="info">
+                    <h3 style="color: #dc3545 !important;"><i class="fa-solid fa-seedling"></i> Ingrédients frais</h3>
+                    <p style="color: #000000 !important;">Préparés chaque jour avec des ingrédients de qualité.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="ican">
+                    <i class="fas fa-motorcycle"></i>
+                </div>
+                <div class="info">
+                    <h3 style="color: #dc3545 !important;"><i class="fa-solid fa-truck"></i> Livraison rapide</h3>
+                    <p style="color: #000000 !important;">Livraison disponible 24h/24.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="ican">
+                    <i class="fas fa-hamburger"></i>
+                </div>
+                <div class="info">
+                    <h3 style="color: #dc3545 !important;"><i class="fa-solid fa-burger"></i> Meilleur goût</h3>
+                    <p style="color: #000000 !important;">Une saveurs unique que vous allez adorer.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="title">Notre Menu</h2>
+        <div class="content">
+            <!-- TACOS -->
+            <a href="tacos.html" class="projects-card" data-name="tacos">
+                <div class="projects-info">
+                    <h3>Tacos</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(4).jpg" alt="Tacos">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos tacos.</p>
+                </div>
+            </a>
+
+            <!-- BURGER -->
+            <a href="burger.html" class="projects-card" data-name="burger">
+                <div class="projects-info">
+                    <h3>Burgers</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(3).jpg" alt="Burger">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos burgers.</p>
+                </div>
+            </a>
+
+            <!-- PIZZA -->
+            <a href="pizza.html" class="projects-card" data-name="pizza">
+                <div class="projects-info">
+                    <h3>Pizzas</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(2).jpg" alt="Pizza">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez toutes nos pizzas.</p>
+                </div>
+            </a>
+
+            <!-- SANDWICH -->
+            <a href="Sandwich.html" class="projects-card" data-name="sandwich">
+                <div class="projects-info">
+                    <h3>Sandwichs</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(6).jpg" alt="Sandwich">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos Sandwichs.</p>
+                </div>
+            </a>
+
+            <!-- TASTY CROUSTY -->
+            <a href="tastycrousty.html" class="projects-card" data-name="crip">
+                <div class="projects-info">
+                    <h3>Tasty Crousty</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(7).jpg" alt="crip">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos Tasty Crousty.</p>
+                </div>
+            </a>
+
+            <!-- PASTICCIO -->
+            <a href="pasticcio.html" class="projects-card" data-name="pasticcio">
+                <div class="projects-info">
+                    <h3>Pasticcio</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(31).jpg" alt="pasticcio">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos Pasticcios.</p>
+                </div>
+            </a>
+
+            <!-- BOISSONS -->
+            <a href="boissons.html" class="projects-card" data-name="boissons">
+                <div class="projects-info">
+                    <h3>Soda & Dessert</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(15).jpg" alt="Boissons">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍹 Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez toutes nos sodas et desserts.</p>
+                </div>
+            </a>
+
+            <!-- WRAP -->
+            <a href="wrap.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>Wraps</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(32).jpg" alt="wrap">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos wrap.</p>
+                </div>
+            </a>
+
+            <!-- SALADE -->
+            <a href="salade.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>salade</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(33).jpg" alt="salade">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos salade.</p>
+                </div>
+            </a>
+
+            <!-- PAKITO -->
+            <a href="pakito.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>pakito</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(24).jpg" alt="pakito">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos pakito.</p>
+                </div>
+            </a>
+
+            <!-- JUS -->
+            <a href="jus.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>jus</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(34).jpg" alt="jus">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos jus.</p>
+                </div>
+            </a>
+
+            <!-- TACOS BOWL -->
+            <a href="tacosbowl.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>tacos bowl</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(35).jpg" alt="tacos bowl">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos tacos bowl.</p>
+                </div>
+            </a>
+
+            <!-- SIMPLEMENT -->
+            <a href="simplement.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>Simplement</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(36).jpg" alt="simplement">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos produits.</p>
+                </div>
+            </a>
+
+            <!-- MINI PAIN CAKES -->
+            <a href="minipaincake.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>Mini Pain Cakes</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(37).jpg" alt="mini pain cake">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos mini pain cakes.</p>
+                </div>
+            </a>
+
+            <!-- PLAT -->
+            <a href="plat.html" class="projects-card">
+                <div class="projects-info">
+                    <h3>plat</h3>
+                </div>
+                <div class="projects-images">
+                    <img src="images/images(38).jpg" alt="plat">
+                    <div class="image-overlay">
+                        <span class="menu-btn">🍽️ Voir le menu</span>
+                    </div>
+                </div>
+                <div class="projects-info">
+                    <p>Découvrez tous nos plats.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- قسم السلة (Mon panier) -->
+    <section class="cart-section">
+        <h2>Mon panier</h2>
+        <p>Nombre de produits : <span id="cart-count">0</span></p>
+        
+        <div id="cart"></div>
+        
+        <p id="empty-cart">Votre panier est vide.</p>
+        
+        <div class="cart-summary-box" style="margin: 20px 0; padding: 15px; background: rgba(255, 255, 255, 0.05); border-radius: 8px;">
+            <div style="margin-bottom: 15px; text-align: left; padding-left: 10px;">
+                <span id="cart-total" style="color: #ffffff !important; font-size: 24px; font-weight: bold;">0 DH</span>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 10px; align-items: center;">
+                <button id="order-btn" style="padding: 12px; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; width: 95%;">Commander</button>
+                <button id="clear-cart" style="padding: 12px; background: #dc3545; color: white; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; width: 95%;">Vider le panier</button>
+            </div>
+        </div>
+        
+        <div class="contact-restaurant">
+            <h3>📞 Contact Restaurant</h3>
+            <p>📱 Téléphone 1 :</p>
+            <p class="contact-number">+212 6 15 13 80 64</p>
+            <p>📱 Téléphone 2 :</p>
+            <p class="contact-number">+212 6 60 46 59 60</p>
+            <p>📍 Adresse :</p>
+            <p class="contact-number">Salé, Maroc</p>
+            <p>🕒 Ouvert :</p>
+            <p class="contact-number">24h/24</p>
+            <a href="tel:+212615138064" class="call-btn">
+                📞 Appeler maintenant
+            </a>
+        </div>
+    </section>
+
+    <!-- قسم الآراء (Avis des clients) -->
+    <section class="reviews" style="background-color: #000000 !important; color: #ffffff !important; padding: 30px 20px;">
+        <div class="reviews-summary">
+            <h3>
+                <span id="average-rating">5.0</span> ⭐
+            </h3>
+            <p>
+                Basé sur <span id="reviews-count">0</span> avis
+            </p>
+        </div>
+        <h2 style="color: #ffffff !important;">Avis des clients</h2>
+        
+        <div class="add-review" style="background: #111111 !important; border: 1px solid #333333; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+            <h3 style="color: #ffffff !important;">Laissez votre avis</h3>
+            <input type="text" id="review-name" placeholder="Votre nom" style="background: #ffffff !important; color: #000000 !important; border: 1px solid #444; padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px;">
+            <textarea id="review-text" placeholder="Votre avis" style="background: #ffffff !important; color: #000000 !important; border: 1px solid #444; padding: 10px; width: 100%; margin: 10px 0; border-radius: 5px;"></textarea>
+            <div class="rating">
+                <span class="star" data-value="1">★</span>
+                <span class="star" data-value="2">★</span>
+                <span class="star" data-value="3">★</span>
+                <span class="star" data-value="4">★</span>
+                <span class="star" data-value="5">★</span>
+            </div>
+            <button id="add-review-btn" style="background: #ff9800 !important; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; margin-top: 10px; font-weight: bold;">Envoyer</button>
+        </div>
+
+        <div class="review-card" style="background: #111111 !important; border: 1px solid #333333; padding: 15px; border-radius: 10px; margin-bottom: 15px; color: #ffffff !important;">
+            <h3 style="color: #ffc107 !important;">⭐⭐⭐⭐⭐</h3>
+            <p style="color: #dddddd !important;">"Les meilleurs tacos que j'ai mangés !"</p>
+            <span style="color: #ffc107 !important; font-weight: bold;">- Youssef</span>
+        </div>
+        <div class="review-card" style="background: #111111 !important; border: 1px solid #333333; padding: 15px; border-radius: 10px; margin-bottom: 15px; color: #ffffff !important;">
+            <h3 style="color: #ffc107 !important;">⭐⭐⭐⭐⭐</h3>
+            <p style="color: #dddddd !important;">"Service rapide et nourriture délicieuse."</p>
+            <span style="color: #ffc107 !important; font-weight: bold;">- Sara</span>
+        </div>
+        <div class="review-card" style="background: #111111 !important; border: 1px solid #333333; padding: 15px; border-radius: 10px; margin-bottom: 15px; color: #ffffff !important;">
+            <h3 style="color: #ffc107 !important;">⭐⭐⭐⭐⭐</h3>
+            <p style="color: #dddddd !important;">"Je recommande vivement Dream Tacos."</p>
+            <span style="color: #ffc107 !important; font-weight: bold;">- Hamza</span>
+        </div>
+    </section>
+
+    <!-- قسم أوقات العمل -->
+    <section class="opening-hours">
+        <h2 class="title">Horaires d'ouverture</h2>
+        <div class="hours-box">
+            <p data-day="1"><strong>Lundi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="2"><strong>Mardi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="3"><strong>Mercredi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="4"><strong>Jeudi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="5"><strong>Vendredi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="6"><strong>Samedi :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+            <p data-day="0"><strong>Dimanche :</strong> <span>Ouvert&nbsp;24h/24</span></p>
+        </div>
+    </section>
+
+    <section class="location">
+        <h2 class="title">Notre Localisation</h2>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps?q=Dream%20Tacos%20Sal%C3%A9&output=embed"
+                width="100%"
+                height="280"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+        <a href="https://maps.apple.com/p/Fb.9.jvvxx7W2k" target="_blank" class="main-btn">
+            📍 Ouvrir dans Maps
+        </a>
+    </section>
+
+    <footer class="footer">
+        <p class="footer-title">2026 Dream Tacos - It's Food o'clock.</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/tacos_dream_" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Sauce Popup Modal -->
+    <div id="souce-popup" class="popup-overlay" style="display: none;">
+        <div class="popup-content">
+            <h3>Choisissez votre sauce</h3>
+            <div style="display: flex; gap: 10px; justify-content: center; margin: 15px 0;">
+                <button id="douce-btn" style="padding: 10px 15px; background: #28a745; color: white; border: none; border-radius: 5px; cursor: pointer;">Sauce Douce</button>
+                <button id="piquante-btn" style="padding: 10px 15px; background: #dc3545; color: white; border: none; border-radius: 5px; cursor: pointer;">Sauce Piquante</button>
+            </div>
+            <button id="close-popup" style="padding: 5px 10px; background: #6c757d; color: white; border: none; border-radius: 5px; cursor: pointer;">Fermer</button>
+        </div>
+    </div>
+
+    <!-- Customer Info Popup -->
+    <div id="customer-popup" class="popup-overlay" style="display: none;">
+        <div class="popup-content">
+            <h3>Entrez vos coordonnées</h3>
+            <input type="text" id="customer-name" placeholder="Nom" required>
+            <input type="tel" id="customer-phone" placeholder="Téléphone" required>
+            <div class="popup-buttons" style="display: flex; gap: 10px; justify-content: space-between; margin-top: 15px;">
+                <button id="confirm-order" class="btn-confirm" style="padding: 8px 15px; font-size: 14px; flex: 1;">Envoyer</button>
+                <button id="close-order-popup" class="btn-cancel" style="padding: 8px 15px; font-size: 14px; flex: 1;">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- كود جافاسكريبت لتوحيد أبعاد أيام العمل وتلوين اليوم الحالي -->
+    <script>
+        const currentDay = new Date().getDay();
+        const dayElements = document.querySelectorAll('.hours-box p[data-day]');
+        dayElements.forEach(el => {
+            el.style.display = 'flex';
+            el.style.justifyContent = 'space-between';
+            el.style.alignItems = 'center';
+            el.style.padding = '12px 15px';
+            el.style.margin = '10px 0';
+            el.style.borderRadius = '8px';
+            el.style.backgroundColor = '#22252a';
+
+            if (parseInt(el.getAttribute('data-day')) === currentDay) {
+                el.style.backgroundColor = '#28a745';
+                el.style.color = '#ffffff';
+            }
+        });
+    </script>
+
+    <a href="https://wa.me/212615138064" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button id="backToTop">↑</button>
+    <div id="notification-box"></div>
+
+</body>
+</html>
